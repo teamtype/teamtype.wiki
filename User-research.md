@@ -1,4 +1,4 @@
-## User with a "pair programming" use case
+## 2023-11-23: User with a "pair programming" use case
 
 - Why are you interested in our solution? Use cases?
 	- pair programming from home (99% the same colleague)
@@ -60,7 +60,7 @@
 	- Not sure if we want that?
 - Do we want to focus on the pair programming approach first?
 
-## User with a "community notes" use case
+## 2023-12-14: User with a "community notes" use case
 
 - What does your use case look like?
 	- writing texts + conceptual notes, as well as minutes of meetings
