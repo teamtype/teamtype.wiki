@@ -1,0 +1,22 @@
+## 2024-01-18: Occasional user of Vim
+
+- Feedback on the README:
+    - plugin *for* Neovim
+    - Mention cloning the repo
+    - "find the source" is confusing, in the wrong place. Sounds like a command. Delete it.
+        - Phrasing: "First, we set up the server"
+        - "The server also works without everything else. You can try it in your browser. To try out the server"
+        - "It's nicer to do it from your own editor. For that, we need to connect the server to your thingamajig. This means we have to initialize the daemon."
+        - "After the usual npm install" -> Better as a comment
+            - Write more chronologically
+    - Linked Rollup not necessary
+    - Playground-Wiki is arbitrarily specified, make it more generic
+    - "what's happening now?" -> explain again what the steps do/why you do them?
+    - After `mkdir`: explain: These lines create a config file
+    - Phrasing suggestion: To run *it* -> the daemon, start it with
+- Setup was difficult
+    - Describe better in README: Components must be initialized manually
+- Missing: Where is the output directory?
+- Question: Can other projects also use this?
+- Question: Can I have a Git repo in the folder?
+- Use case: Group works with Ethersync, pushes it somewhere, then someone changes something via Git, you pull. It would be good if everything works together :D
